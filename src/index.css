@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Playfair Display", Georgia, serif;
+    --font-body: "Lora", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+    --theme-bg: #faf9f5;
+    --theme-surface: #ffffff;
+    --theme-surface-muted: #f3f1ec;
+    --theme-surface-alt: #fef9eb;
+    --theme-border: #e2ddd3;
+    --theme-border-subtle: #ede9e0;
+    --theme-ink: #181a1f;
+    --theme-ink-muted: #575b66;
+    --theme-accent: #1d4ed8;
+    --theme-accent-hover: #1e40af;
+    --theme-accent-ink: #ffffff;
+    --theme-accent-soft: #eff4ff;
+    --theme-accent-soft-ink: #1e3a8a;
+    --theme-hero-from: #141923;
+    --theme-hero-via: #1a2335;
+    --theme-hero-to: #1e3a8a;
+    --theme-highlight-bg: #fef08a;
+    --theme-highlight-ink: #1e293b;
+    --theme-radius-card: 1rem;
+    --theme-radius-btn: 0.5rem;
+    --theme-card-pad: 1.75rem;
+    --theme-stack-gap: 1.5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    font-family: var(--font-body);
+    background-color: var(--theme-bg);
+    color: var(--theme-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media print {
+  header,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  article {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}

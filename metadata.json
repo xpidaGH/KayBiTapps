@@ -1,0 +1,6 @@
+{
+  "name": "KayBiTapps",
+  "description": "Multiplatform build-along tutorials for 63 KayBiT projects translated into 29 internationalization languages with code-block preservation, native cross-browser TTS audio tutoring, and a multilingual User Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
